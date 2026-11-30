@@ -8,6 +8,7 @@ Je suis passionné par la conception de solutions entre électronique, programma
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ayoubnouayti.github.io/ayoubnouayti/)
 [![GitHub](https://img.shields.io/badge/GitHub-ayoubnouayti-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayoubnouayti)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-nouayti/)
 
 </div>
 
