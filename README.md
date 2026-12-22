@@ -41,6 +41,8 @@ Je suis passionné par la conception de solutions entre électronique, programma
 | --- | --- | --- |
 | [🔗 Réseau CAN multi-capteurs](https://github.com/ayoubnouayti/bus-can) | Réseau de nœuds STM32 communiquant sur bus CAN avec interface de supervision Qt. | `STM32` `C` `CAN` `Qt` |
 | [🔗 Machine à café automatique](https://github.com/ayoubnouayti/coffee-machine-tia-portal) | Conception et automatisation d'une machine à café avec TIA Portal. | `TIA Portal` `Automatisme` |
+## Dernier projet
+blabla
 
 ## 📊 Activité GitHub
 
