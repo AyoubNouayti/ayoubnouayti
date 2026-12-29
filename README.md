@@ -48,8 +48,8 @@ https://github.com/user-attachments/assets/4560c5b3-e945-413a-8f8e-c732355e3626
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ayoubnouayti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubnouayti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ayoubnouayti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ayoubnouayti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
