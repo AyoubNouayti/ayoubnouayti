@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/478053ce-6eec-4ca9-9765-e1c09769a7d7
-
-
-
 <div align="center">
 
 # Bonjour, je suis Ayoub Nouayti 👋
