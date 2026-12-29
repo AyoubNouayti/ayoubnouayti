@@ -39,8 +39,12 @@ Je suis passionné par la conception de solutions entre électronique, programma
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| [🔗 Réseau CAN multi-capteurs](https://github.com/ayoubnouayti/bus-can) | Réseau de nœuds STM32 communiquant sur bus CAN avec interface de supervision Qt. | `STM32` `C` `CAN` `Qt` |
-| [🔗 Machine à café automatique](https://github.com/ayoubnouayti/coffee-machine-tia-portal) | Conception et automatisation d'une machine à café avec TIA Portal. | `TIA Portal` `Automatisme` |
+| [🔗 Réseau CAN multi-capteurs](https://github.com/ayoubnouayti/bus-can) | Deux nœuds STM32F411 (capteurs DHT11, contrôleur CAN MCP2515) communiquant sur bus CAN, avec interface de supervision Qt. | `STM32` `C` `CAN` `Qt` |
+| [🔗 Machine à café automatique](https://github.com/ayoubnouayti/coffee-machine-tia-portal) | Automatisation d'une machine à café (Grafcet, choix de boisson, gestion des niveaux et HMI) sur automate Siemens S7-1200. | `TIA Portal` `S7-1200` `Grafcet` |
+| [🔗 Balance connectée ACE](https://github.com/ayoubnouayti/Projet_Balance_ACE) | Balance sur STM32F411 avec jauges de contrainte, servomoteur, interface Qt et PCB conçu sous KiCad. | `STM32` `C` `Qt` `KiCad` |
+| [🔗 Robot mobile ROS2](https://github.com/ayoubnouayti/Robot-Mobile-ROS2) | Navigation autonome d'un robot mobile sous ROS2/Gazebo : cartographie LiDAR, planification de trajectoire et évitement d'obstacles. | `ROS2` `Gazebo` `LiDAR` |
+| [🔗 Caméra de sécurité](https://github.com/ayoubnouayti/Security-Camera-Recording-tia-portal) | Enregistrement caméra et éclairage de sécurité pilotés par automate Siemens S7-1200, avec gestion des alarmes. | `TIA Portal` `S7-1200` |
+| [🔗 Commande de trois moteurs](https://github.com/ayoubnouayti/Three-Motors-tia-portal) | Démarrage séquentiel de trois moteurs avec temporisations, interverrouillages et gestion des défauts sur S7-1200. | `TIA Portal` `S7-1200` |
 ## Dernier projet
 https://github.com/user-attachments/assets/4560c5b3-e945-413a-8f8e-c732355e3626
 
