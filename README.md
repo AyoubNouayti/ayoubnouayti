@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/478053ce-6eec-4ca9-9765-e1c09769a7d7
+
+
+
 <div align="center">
 
 # Bonjour, je suis Ayoub Nouayti 👋
@@ -42,7 +48,7 @@ Je suis passionné par la conception de solutions entre électronique, programma
 | [🔗 Réseau CAN multi-capteurs](https://github.com/ayoubnouayti/bus-can) | Réseau de nœuds STM32 communiquant sur bus CAN avec interface de supervision Qt. | `STM32` `C` `CAN` `Qt` |
 | [🔗 Machine à café automatique](https://github.com/ayoubnouayti/coffee-machine-tia-portal) | Conception et automatisation d'une machine à café avec TIA Portal. | `TIA Portal` `Automatisme` |
 ## Dernier projet
-blabla
+https://github.com/user-attachments/assets/4560c5b3-e945-413a-8f8e-c732355e3626
 
 ## 📊 Activité GitHub
 
